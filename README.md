@@ -1,43 +1,40 @@
-# What Permissions Do Popular AI Chrome Extensions Request? (Dec 2026 Snapshot)
+# What access do AI extensions request in Chrome? (Dec 2026 Snapshot)
 
-An open, primary-source manifest audit of **120 popular AI Chrome extensions** representing **540,707,000+ combined published installs**, parsed directly from live public Chrome Web Store CRX `manifest.json` packages on **December 16, 2026**.
+Browser extensions have become one of the fastest ways people bring AI into email, documents, and web apps. Every extension ships with a `manifest.json` file declaring the exact browser permissions it asks Chrome for at install time. To see how broad those permissions actually are across the category, we downloaded the live public CRX packages of **120 popular AI Chrome extensions** (representing **540.7 million+ combined published installs** across eight categories) and parsed their `manifest.json` files directly on December 16, 2026.
 
-**Interactive report, charts & searchable appendix:** https://www.incredible.one/research/chrome-ai-extension-permissions
+**Interactive paper, figures & searchable appendix:** https://www.incredible.one/research/chrome-ai-extension-permissions
 
-## Key aggregate findings (n = 120 extensions, required install-time declarations)
+## Summary of findings (n = 120 extensions, 100% Manifest V3)
 
-- **70.0% (84 / 120)** request install-time host access to **all websites** (`<all_urls>`, `http://*/*`, `https://*/*`, or `*://*/*`).
-- **69.2% (83 / 120)** declare the **`scripting`** permission (injecting scripts into pages).
-- **58.3% (70 / 120)** declare **`tabs`** access.
-- **34.2% (41 / 120)** declare **`cookies`** access.
-- **18.3% (22 / 120)** declare **`webRequest`**, **6.7% (8 / 120)** declare **`clipboardRead`**, and **6.7% (8 / 120)** declare Chrome's **`debugger`** API.
-- **100% (120 / 120)** ship on **Manifest V3**.
+- **Seven in ten (70.0%) request install-time access across all websites.** Eighty-four of 120 extensions declare a wildcard all-sites pattern (`<all_urls>`, `*://*/*`, `http://*/*`, or `https://*/*`) in required host permissions (68) or content-script match rules (16 more).
+- **Page scripting and tab visibility are the norm.** Eighty-three extensions (69.2%) request Chrome's `scripting` permission and 70 (58.3%) request `tabs` access (60 declare both a broad URL pattern and `scripting`).
+- **One in three (34.2%) requests `cookies` at install time, with sharp category swings.** Forty-one extensions declare required `cookies` access. That share climbs to **57%** (8 of 14) in AI Sales, LinkedIn & CRM Helpers and **47%** (8 of 17) in AI Writing, Grammar & Email tools, compared with **17%** (3 of 18) in AI Sidebars & General Assistants and **17%** (2 of 12) in Translation, Reading & Voice tools.
+- **High-privilege permissions appear in a smaller subset.** Twenty-two extensions (18.3%) request `webRequest`, 8 (6.7%) request `clipboardRead`, 8 (6.7%) request Chrome's `debugger` API, and 2 (1.7%) request `history` or `bookmarks` as required permissions (optional permissions are recorded separately in the dataset).
 
-### Breakdown by category
+| Required install-time permission | Extensions (n = 120) | Share |
+|---|---:|---:|
+| All URLs (`<all_urls>` / `http(s)://*/*`) | 84 | 70.0% |
+| `scripting` | 83 | 69.2% |
+| `tabs` | 70 | 58.3% |
+| `cookies` | 41 | 34.2% |
+| `webRequest` | 22 | 18.3% |
+| `clipboardRead` | 8 | 6.7% |
+| `debugger` | 8 | 6.7% |
+| `history` or `bookmarks` | 2 | 1.7% |
 
-| Category | Audited | All URLs | `scripting` | `cookies` | `tabs` |
-|---|---:|---:|---:|---:|---:|
-| AI Writing, Grammar & Email | 17 | 15/17 (88%) | 12/17 (71%) | 8/17 (47%) | 10/17 (59%) |
-| AI Sidebars & General Assistants | 18 | 14/18 (78%) | 13/18 (72%) | 3/18 (17%) | 11/18 (61%) |
-| AI Meeting, Video & YouTube Summarizers | 17 | 12/17 (71%) | 9/17 (53%) | 6/17 (35%) | 8/17 (47%) |
-| AI Browser Automation, Agents & Scraping | 16 | 11/16 (69%) | 15/16 (94%) | 5/16 (31%) | 14/16 (88%) |
-| AI Translation, Reading & Voice | 12 | 8/12 (67%) | 8/12 (67%) | 2/12 (17%) | 5/12 (42%) |
-| AI Coding, Developer & Research | 13 | 8/13 (62%) | 9/13 (69%) | 4/13 (31%) | 6/13 (46%) |
-| AI PDF, Docs & Tab/Productivity | 13 | 8/13 (62%) | 9/13 (69%) | 5/13 (38%) | 6/13 (46%) |
-| AI Sales, LinkedIn & CRM Helpers | 14 | 8/14 (57%) | 8/14 (57%) | 8/14 (57%) | 10/14 (71%) |
+## Files & verification
 
-## Files
+- `data/chrome_ai_extension_permissions_2026_12.csv` and `.json`: all 120 extensions in alphabetical order, with exact required and optional manifest permissions, host patterns, Chrome Web Store URLs, and published user counts.
+- `summary.json` and `scripts/summarize.py`: overall and per-category counts.
 
-- `data/chrome_ai_extension_permissions_2026_12.csv` & `.json` — Full 120-extension alphabetical dataset parsed directly from live CRX `manifest.json`
-- `summary.json` — Overall and per-category counts
-- `scripts/summarize.py` — Reproducible verification script
+Each extension is weighted equally in the percentages (published install counts are skewed heavily by a few large PDF and productivity tools totaling over 382 million installs). Manifest declarations measure what an extension requests at install time rather than runtime browsing behavior.
 
 ---
 
 ## About this snapshot
 
 - **Snapshot date:** December 16, 2026 (point-in-time archival snapshot).
-- **Disclaimer:** All fields were measured directly from publicly accessible files (`robots.txt`, `llms.txt`, and public Chrome Web Store CRX `manifest.json` packages) on December 16, 2026. Site rules and extension manifests change over time; inspect the live source URL for current state.
+- **Disclaimer:** Every field was measured from publicly accessible primary sources on December 16, 2026. Vendor policies, certifications, pricing, `robots.txt` rules, and extension manifests change over time; check the linked official URLs for current terms.
 - **License:** Data under **CC-BY-4.0**, verification scripts under **MIT** (see `LICENSE`).
-- **Publisher:** Published as open research by [Incredible](https://www.incredible.one/) (Norditech AB, Sweden), a desktop AI agent for Mac and Windows (SOC 2 Type II, ISO 27001, 7-day free trial).
+- **Publisher:** Published as open research by [Incredible](https://www.incredible.one/) (Norditech AB, Sweden), a desktop AI agent for Mac and Windows with SOC 2 Type II and ISO 27001 certification and a 7-day free trial.
 
