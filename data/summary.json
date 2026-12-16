@@ -1,0 +1,163 @@
+{
+  "snapshot_date": "2026-12-16",
+  "total_extensions": 780,
+  "combined_users_min": 556431000,
+  "manifest_v3_count": 780,
+  "required_permissions": {
+    "all_urls": 402,
+    "host_permissions_all_urls": 322,
+    "all_urls_and_scripting": 261,
+    "all_urls_and_cookies": 89,
+    "scripting": 404,
+    "tabs": 342,
+    "cookies": 125,
+    "web_request": 80,
+    "clipboard_read": 26,
+    "debugger": 45,
+    "history_or_bookmarks": 12
+  },
+  "by_category": {
+    "AI Browser Automation, Agents & Scraping": {
+      "n": 112,
+      "all_urls": 78,
+      "cookies": 27,
+      "scripting": 74,
+      "tabs": 71,
+      "users_min": 388426000
+    },
+    "AI Coding & Developer Tools": {
+      "n": 53,
+      "all_urls": 24,
+      "cookies": 8,
+      "scripting": 37,
+      "tabs": 21,
+      "users_min": 2429000
+    },
+    "AI Creative, Image & Video": {
+      "n": 28,
+      "all_urls": 11,
+      "cookies": 1,
+      "scripting": 13,
+      "tabs": 12,
+      "users_min": 510000
+    },
+    "AI Detection & Academic Tools": {
+      "n": 32,
+      "all_urls": 27,
+      "cookies": 4,
+      "scripting": 25,
+      "tabs": 14,
+      "users_min": 349000
+    },
+    "AI Meetings, Transcription & Voice": {
+      "n": 103,
+      "all_urls": 53,
+      "cookies": 15,
+      "scripting": 60,
+      "tabs": 47,
+      "users_min": 22867000
+    },
+    "AI PDF, Docs & Tab/Productivity": {
+      "n": 89,
+      "all_urls": 27,
+      "cookies": 8,
+      "scripting": 34,
+      "tabs": 35,
+      "users_min": 23927000
+    },
+    "AI Prompt & ChatGPT Utilities": {
+      "n": 28,
+      "all_urls": 9,
+      "cookies": 1,
+      "scripting": 11,
+      "tabs": 11,
+      "users_min": 486000
+    },
+    "AI Search & Research Assistants": {
+      "n": 55,
+      "all_urls": 21,
+      "cookies": 4,
+      "scripting": 21,
+      "tabs": 19,
+      "users_min": 5428000
+    },
+    "AI Sidebars & General Copilots": {
+      "n": 96,
+      "all_urls": 37,
+      "cookies": 9,
+      "scripting": 30,
+      "tabs": 28,
+      "users_min": 31036000
+    },
+    "AI Summarizers, Reading & YouTube": {
+      "n": 81,
+      "all_urls": 55,
+      "cookies": 16,
+      "scripting": 40,
+      "tabs": 30,
+      "users_min": 18878000
+    },
+    "AI Translation & Language": {
+      "n": 16,
+      "all_urls": 9,
+      "cookies": 3,
+      "scripting": 9,
+      "tabs": 6,
+      "users_min": 6165000
+    },
+    "AI Writing, Grammar & Email": {
+      "n": 87,
+      "all_urls": 51,
+      "cookies": 29,
+      "scripting": 50,
+      "tabs": 48,
+      "users_min": 55930000
+    }
+  },
+  "install_tiers": {
+    "1m_plus": {
+      "n": 30,
+      "all_urls": 23,
+      "all_urls_pct": 76.7,
+      "cookies": 10,
+      "cookies_pct": 33.3,
+      "web_request": 8,
+      "web_request_pct": 26.7,
+      "debugger": 3,
+      "debugger_pct": 10.0
+    },
+    "100k_to_999k": {
+      "n": 102,
+      "all_urls": 69,
+      "all_urls_pct": 67.6,
+      "cookies": 28,
+      "cookies_pct": 27.5,
+      "web_request": 18,
+      "web_request_pct": 17.6,
+      "debugger": 9,
+      "debugger_pct": 8.8
+    },
+    "10k_to_99k": {
+      "n": 258,
+      "all_urls": 133,
+      "all_urls_pct": 51.6,
+      "cookies": 48,
+      "cookies_pct": 18.6,
+      "web_request": 31,
+      "web_request_pct": 12.0,
+      "debugger": 15,
+      "debugger_pct": 5.8
+    },
+    "1k_to_9k": {
+      "n": 390,
+      "all_urls": 177,
+      "all_urls_pct": 45.4,
+      "cookies": 39,
+      "cookies_pct": 10.0,
+      "web_request": 23,
+      "web_request_pct": 5.9,
+      "debugger": 18,
+      "debugger_pct": 4.6
+    }
+  }
+}
