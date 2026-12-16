@@ -1,0 +1,108 @@
+{
+  "snapshot_date": "2026-12-16",
+  "total_extensions": 120,
+  "combined_users_min": 540707000,
+  "manifest_version_counts": {
+    "3": 120
+  },
+  "required_permissions": {
+    "all_urls": 84,
+    "scripting": 83,
+    "tabs": 70,
+    "cookies": 41,
+    "web_request": 22,
+    "clipboard_read": 8,
+    "debugger": 8,
+    "history_or_bookmarks": 2
+  },
+  "by_category": {
+    "AI Browser Automation, Agents & Scraping": {
+      "n": 16,
+      "users_min_sum": 5720000,
+      "all_urls": 11,
+      "scripting": 15,
+      "tabs": 14,
+      "cookies": 5,
+      "web_request": 3,
+      "clipboard_read": 1,
+      "debugger": 1
+    },
+    "AI Coding, Developer & Research": {
+      "n": 13,
+      "users_min_sum": 1040000,
+      "all_urls": 8,
+      "scripting": 9,
+      "tabs": 6,
+      "cookies": 4,
+      "web_request": 2,
+      "clipboard_read": 1,
+      "debugger": 1
+    },
+    "AI Meeting, Video & YouTube Summarizers": {
+      "n": 17,
+      "users_min_sum": 17820000,
+      "all_urls": 12,
+      "scripting": 9,
+      "tabs": 8,
+      "cookies": 6,
+      "web_request": 4,
+      "clipboard_read": 0,
+      "debugger": 0
+    },
+    "AI PDF, Docs & Tab/Productivity": {
+      "n": 13,
+      "users_min_sum": 382547000,
+      "all_urls": 8,
+      "scripting": 9,
+      "tabs": 6,
+      "cookies": 5,
+      "web_request": 4,
+      "clipboard_read": 0,
+      "debugger": 0
+    },
+    "AI Sales, LinkedIn & CRM Helpers": {
+      "n": 14,
+      "users_min_sum": 4650000,
+      "all_urls": 8,
+      "scripting": 8,
+      "tabs": 10,
+      "cookies": 8,
+      "web_request": 2,
+      "clipboard_read": 0,
+      "debugger": 0
+    },
+    "AI Sidebars & General Assistants": {
+      "n": 18,
+      "users_min_sum": 58230000,
+      "all_urls": 14,
+      "scripting": 13,
+      "tabs": 11,
+      "cookies": 3,
+      "web_request": 3,
+      "clipboard_read": 1,
+      "debugger": 4
+    },
+    "AI Translation, Reading & Voice": {
+      "n": 12,
+      "users_min_sum": 19230000,
+      "all_urls": 8,
+      "scripting": 8,
+      "tabs": 5,
+      "cookies": 2,
+      "web_request": 3,
+      "clipboard_read": 1,
+      "debugger": 1
+    },
+    "AI Writing, Grammar & Email": {
+      "n": 17,
+      "users_min_sum": 51470000,
+      "all_urls": 15,
+      "scripting": 12,
+      "tabs": 10,
+      "cookies": 8,
+      "web_request": 1,
+      "clipboard_read": 4,
+      "debugger": 1
+    }
+  }
+}
